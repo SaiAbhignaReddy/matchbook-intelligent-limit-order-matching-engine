@@ -1,0 +1,6 @@
+{
+  "name": "MatchBook – Intelligent Limit Order Matching Engine",
+  "description": "An educational electronic stock exchange simulator comparing naive array matching against a self-balancing AVL Tree, doubly-linked FIFO queues, and Hash Map index using Price-Time Priority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
